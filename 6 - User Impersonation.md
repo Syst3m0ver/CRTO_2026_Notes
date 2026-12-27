@@ -22,7 +22,7 @@ beacon> steal_token [PID]
 beacon> rev2self # To instruct Beacon to stop impersonating a token, whether made or stolen,
 ```
 
-### 2.1 **Store/Use Tokens
+### 2.1 **Store/Use Tokens**
 > If you drop impersonation and the process subsequently closes, you can no longer impersonate it again
 The token-store command is used to manage tokens, such as:
 
