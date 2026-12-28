@@ -1,7 +1,7 @@
 
 ## Lateral Movement
 
-> Can be done using 2 methods.
+> Can be done using 2 methods.\\
 > Better OPSEC method is under
 
 ## jump
