@@ -6,11 +6,10 @@
 ## jump
 
 The jump command is a one-stop-shop for lateral movement, as it automates all the steps required to execute a new Beacon payload on a target.  This includes:
-
-    Uploading a payload to the target.
-    Remotely executing that payload.
-    Connecting to the new Beacon session (in the case of P2P).
-    Deleting the payload from the target.
+- Uploading a payload to the target.
+- Remotely executing that payload.
+- Connecting to the new Beacon session (in the case of P2P).
+- Deleting the payload from the target.
 
 ```
 Syntax: jump [exploit] [target] [listener]
